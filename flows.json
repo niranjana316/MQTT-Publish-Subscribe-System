@@ -1,0 +1,26 @@
+[
+    {
+        "id": "3cd02a75b90433d0",
+        "type": "function",
+        "z": "070fc5e1cc99725f",
+        "name": "function 3",
+        "func": "if (msg.topic === \"home/temperature\") {\n    msg.payload = msg.payload.temperature;\n    return [msg, null];\n}\n\nif (msg.topic === \"home/motion\") {\n    msg.payload = msg.payload.motion;\n    return [null, msg];\n}",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 440,
+        "y": 1040,
+        "wires": [
+            [
+                "0ee8ee9fbbe2edd2",
+                "392eeed81a20246b"
+            ],
+            [
+                "bbd84da8787bbed3"
+            ]
+        ]
+    }
+]
